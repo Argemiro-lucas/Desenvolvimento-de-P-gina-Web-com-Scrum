@@ -1,0 +1,137 @@
+:root {
+    --primary: #ff6500;   
+    --secondary: #1a1a1a; 
+    --dark: #111111;      
+}
+
+
+.kb-body-dark {
+    background-color: #f2f2f2; 
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.kb-container-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    padding: 20px;
+}
+
+.kb-contact-card {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15); 
+}
+
+
+.kb-header-card h2 {
+    color: var(--secondary);
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.kb-header-card p {
+    color: #7f858d;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.kb-form .input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.kb-form label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #7f858d;
+    margin-bottom: 8px;
+}
+
+.kb-form input, .kb-form textarea {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fdfdfd;
+    font-size: 14px;
+}
+
+.kb-form input:focus, .kb-form textarea:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+
+.kb-btn-primary {
+    background-color: var(--primary);
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.kb-btn-primary:hover {
+    background-color: #e65c00; 
+    transform: scale(1.02);
+}
+
+.kb-footer-card {
+    margin-top: 20px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+
+.kb-footer-card a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.main-header {
+    background: var(--secondary);
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    justify-content: center; 
+    padding: 40px 0;       
+    color: white;
+    width: 100%;
+}
+
+.logo {
+    font-size: 42px;        
+    font-weight: 800;
+    letter-spacing: -1px;  
+    text-align: center;
+}
+
+
+.logo span {
+    color: var(--primary);  
+}
+
+@media (max-width: 480px) {
+    .kb-contact-card {
+        padding: 20px;
+    }
+}
+
